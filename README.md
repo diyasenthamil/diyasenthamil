@@ -1,3 +1,6 @@
+![Uploading image.png…]()
+
+
 # Hey, I'm Diya! 👋
 
 ### An artist's brain, a developer's curiosity, and a mind that refuses to stop building.
