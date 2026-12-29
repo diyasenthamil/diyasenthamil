@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/62d5ca8d-3ee0-4696-ac00-4b45d4849322" />
 
 
 # Hey, I'm Diya! 👋
